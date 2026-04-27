@@ -1,4 +1,4 @@
-# dagster_ml_pipeline
+# 🐙 Dagster ML Pipeline
 
 ## Getting started
 
