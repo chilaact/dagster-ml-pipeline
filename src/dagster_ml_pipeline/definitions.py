@@ -1,0 +1,8 @@
+from dagster import Definitions, load_assets_from_modules
+
+from dagster_ml_pipeline import assets
+
+
+defs = Definitions(
+    assets=load_assets_from_modules([assets]),
+)
